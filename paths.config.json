@@ -1,0 +1,42 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": true,
+    "excludeViewerData": true,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T00:18:38.209+09:00",
+      "bytes": 111924694
+    },
+    {
+      "timestamp": "2026-12-11T01:50:43.995+09:00",
+      "bytes": 111924694
+    },
+    {
+      "timestamp": "2026-12-11T02:00:32.790+09:00",
+      "bytes": 111924694
+    },
+    {
+      "timestamp": "2026-12-11T03:13:02.109+09:00",
+      "bytes": 111924694
+    },
+    {
+      "timestamp": "2026-12-11T03:13:51.739+09:00",
+      "bytes": 111924694
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_7z_topojson\\paths.config.json"
+  },
+  "pagedDatasets": {}
+}
