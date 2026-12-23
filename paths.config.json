@@ -2,7 +2,7 @@
   "config": {
     "excludeMergePMTiles": false,
     "excludePublicRepo": false,
-    "excludeGitHubReleases": true,
+    "excludeGitHubReleases": false,
     "excludeCatalogJson": true,
     "excludeViewerData": true,
     "excludeGitManagement": false
